@@ -40,6 +40,16 @@ try {
 	}
 }
 
-spawn(`node`, ['--test', '--watch', `${dayPath}/index.test.ts`], {
-	stdio: 'inherit', // Forward console logs
-})
+spawn(
+	`node`,
+	[
+		'--watch',
+		'--watch-preserve-output',
+		'--test-reporter',
+		'dot',
+		`${dayPath}/index.test.ts`,
+	],
+	{
+		stdio: 'inherit', // Forward console logs
+	}
+)

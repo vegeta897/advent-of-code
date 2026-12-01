@@ -1,8 +1,6 @@
 {
 	"compilerOptions": {
-		"lib": [
-			"ESNext"
-		],
+		"lib": ["ESNext"],
 		"module": "NodeNext",
 		"target": "esnext",
 		"moduleResolution": "nodenext",
@@ -11,16 +9,12 @@
 		"noEmit": true,
 		"composite": true,
 		"strict": true,
-		"downlevelIteration": true,
 		"skipLibCheck": true,
 		"jsx": "react-jsx",
 		"allowSyntheticDefaultImports": true,
 		"forceConsistentCasingInFileNames": true,
 		"allowJs": true,
-		"types": [
-			"node",
-			"./types"
-		],
+		"types": ["node", "./types"],
 		"erasableSyntaxOnly": true,
 		"paths": {}
 	}
