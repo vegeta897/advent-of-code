@@ -1,0 +1,1 @@
+I liked this one. Still easy but interesting little twists. I know a solution could be written for part 2 that doesn't require actually travelling and counting distances, but I'll save that kind of optimization for when it's really needed, because I know it will be soon.
