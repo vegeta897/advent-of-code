@@ -73,6 +73,12 @@ export const inBounds = (position: XY, map: any[][]) =>
 export const createEmptyMap = <T extends any>(size: number) =>
 	new Array(size).fill(0).map(() => []) as T[][]
 
+export const createMapFromFile = <T extends string>(fileText: string) =>
+	fileText
+		.trim()
+		.split('\n')
+		.map((line) => line.split('') as T[])
+
 // Rotate map 90 degrees clockwise (works with non-square maps)
 export const rotateMap = <T extends any>(map: T[][]) =>
 	map[0].map((_, x) => map.map((_, y) => map[map.length - 1 - y][x]))

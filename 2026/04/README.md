@@ -1,0 +1,1 @@
+Very interesting day. I solved part 1 with a recursive function, but that was completely defeated by part 2. It didn't take me too long to come up with a new approach, and it felt great to see it work almost immediately, especially because I thought it would only be the starting point for a new approach.
