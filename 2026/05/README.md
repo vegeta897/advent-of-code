@@ -1,0 +1,1 @@
+Cache time! I didn't even bother writing the input parser or testing the examples until after I was done. Part 1 was straightforward, and I had an idea of what was coming. The tricky part here was figuring out where and how to cache. I practically guessed at an implementation, and got it right immediately, which felt amazing. Then I got to relax and write that parser.
