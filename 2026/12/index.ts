@@ -216,9 +216,3 @@ Room "2":
 		'19472200',
 	],
 ]
-
-export const getPart2Answer: Answer = (input, example = false) => {
-	return ''
-}
-
-export const part2Examples: Example[] = []
