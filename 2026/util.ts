@@ -19,14 +19,7 @@ export const DIRECTION: Record<DirectionName, Direction> = {
 	LEFT: 3,
 }
 
-export const flipDir = (dir: Direction) =>
-	dir === DIRECTION.UP
-		? DIRECTION.DOWN
-		: dir === DIRECTION.LEFT
-			? DIRECTION.RIGHT
-			: dir === DIRECTION.DOWN
-				? DIRECTION.UP
-				: DIRECTION.LEFT
+export const flipDir = (dir: Direction) => (dir + 2) % 4
 
 export const NEIGHBOR_XY_4WAY: XY[] = [
 	[0, -1],
@@ -83,9 +76,12 @@ export const createMapFromFile = <T extends string>(fileText: string) =>
 export const rotateMap = <T extends any>(map: T[][]) =>
 	map[0].map((_, x) => map.map((_, y) => map[map.length - 1 - y][x]))
 
-export const printMap = (map: any[][]) => {
+export const printMap = <T extends any>(
+	map: T[][],
+	replacer: (v: T) => string = (v) => `${v}`[0]
+) => {
 	for (const row of map) {
-		console.log(row.join(''))
+		console.log(row.map(replacer).join(''))
 	}
 }
 
