@@ -237,9 +237,9 @@ export const getPart2Answer: Answer = (input, example = false) => {
 					if (cachedDistance && cachedDistance <= newPath.length) continue
 					distanceCache.set(robotsKey, newPath.length)
 					let added = false
-					// insert based on score
+					// insert based on path length + score
 					for (let i = states.length - 1; i >= 0; i--) {
-						if (newState[2] <= states[i][2]) {
+						if (newState[1].length + newState[2] <= states[i][1].length + states[i][2]) {
 							states.splice(i + 1, 0, newState)
 							added = true
 							break
