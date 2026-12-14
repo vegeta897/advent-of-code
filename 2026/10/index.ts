@@ -120,7 +120,7 @@ function getRobotScores(robots: XY[], scoreMap: number[][]) {
 	for (const [x, y] of robots) {
 		total += scoreMap[y][x]
 	}
-	return total
+	return total * 0.8 // sweet-spot weight found by experimenting
 }
 
 function getNewStatesForDir(
